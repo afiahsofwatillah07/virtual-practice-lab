@@ -1,0 +1,266 @@
+/* ==========================================================================
+   Virtual Practice Lab — Responsive Breakpoints (1440 / 1024 / 768 / 390 / 360)
+   ========================================================================== */
+
+/* Desktop Large <= 1280px */
+@media (max-width: 1280px) {
+  .shortcut-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .lab-workspace {
+    grid-template-columns: minmax(250px, 280px) minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* Tablet Landscape <= 1024px */
+@media (max-width: 1024px) {
+  .app-sidebar {
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .app-sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close-btn {
+    display: inline-flex;
+  }
+
+  .app-main {
+    margin-left: 0;
+  }
+
+  .topbar-menu-btn {
+    display: inline-flex;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-sidebar-right,
+  .grid-sidebar-left,
+  .material-reader-grid,
+  .review-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .material-toc,
+  .grading-panel {
+    position: static;
+  }
+
+  /* Virtual Lab switches to tabbed interface below 1024px */
+  .lab-mobile-tabs {
+    display: flex;
+  }
+
+  .lab-workspace,
+  .lab-workspace.is-expanded {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .lab-pane {
+    display: none;
+    min-height: 460px;
+  }
+
+  .lab-pane.is-mobile-active {
+    display: flex;
+  }
+
+  .lab-workspace.is-expanded .lab-pane--instructions {
+    display: none;
+  }
+
+  .lab-expand-btn {
+    display: none;
+  }
+
+  /* Auth split panel stacks cleanly */
+  .auth-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-showcase {
+    display: none;
+  }
+
+  .auth-card-brand-mobile {
+    display: flex;
+  }
+}
+
+/* Tablet Portrait <= 768px */
+@media (max-width: 768px) {
+  .app-topbar {
+    padding: 0 var(--space-4);
+  }
+
+  .app-content {
+    padding: var(--space-4);
+  }
+
+  .app-footer {
+    padding: var(--space-4);
+  }
+
+  .topbar-pill-text {
+    display: none;
+  }
+
+  .topbar-pill {
+    padding: 6px;
+  }
+
+  .grid-2,
+  .grid-3,
+  .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .shortcut-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .welcome-banner,
+  .teacher-hero {
+    padding: var(--space-5);
+  }
+
+  .card-header,
+  .card-body {
+    padding: var(--space-4);
+  }
+
+  .filter-search {
+    min-width: 100%;
+    max-width: 100%;
+  }
+
+  .filter-select {
+    flex: 1;
+    min-width: 130px;
+  }
+
+  .invite-link-group {
+    flex-direction: column;
+  }
+
+  .lab-exercise-select {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .lab-controls {
+    width: 100%;
+  }
+
+  .chart-bars {
+    gap: var(--space-2);
+  }
+}
+
+/* Mobile <= 480px (390px & 360px) */
+@media (max-width: 480px) {
+  .grid-4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .shortcut-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .demo-accounts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-panel {
+    padding: var(--space-4);
+  }
+
+  .auth-card {
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+  }
+
+  .topbar-subtitle {
+    display: none;
+  }
+
+  .stat-card {
+    padding: var(--space-4);
+  }
+
+  .stat-card-value {
+    font-size: 1.5rem;
+  }
+
+  .page-header-actions {
+    width: 100%;
+  }
+
+  .page-header-actions .btn {
+    flex: 1;
+  }
+
+  .btn {
+    min-height: 44px;
+  }
+
+  .btn-sm {
+    min-height: 36px;
+  }
+
+  .deadline-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .lab-pane {
+    min-height: 420px;
+  }
+
+  .lab-line-numbers {
+    width: 34px;
+    font-size: 0.75rem;
+  }
+
+  .lab-textarea {
+    font-size: 0.75rem;
+  }
+
+  .lab-mobile-tab {
+    font-size: 0.7rem;
+    padding: 0 4px;
+  }
+
+  .toast-container {
+    top: var(--space-3);
+    right: var(--space-3);
+    left: var(--space-3);
+    width: auto;
+  }
+
+  .modal-backdrop {
+    padding: var(--space-2);
+  }
+
+  .modal-body,
+  .modal-header,
+  .modal-footer {
+    padding: var(--space-4);
+  }
+
+  .score-input-row input {
+    max-width: 96px;
+  }
+}

@@ -1,0 +1,200 @@
+/* ==========================================================================
+   Virtual Practice Lab — Teacher Pages Styles
+   ========================================================================== */
+
+.teacher-hero {
+  background: linear-gradient(125deg, #0F172A 0%, var(--color-secondary-dark) 62%, var(--color-secondary) 100%);
+  color: #FFFFFF;
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
+  box-shadow: var(--shadow-md);
+}
+
+.teacher-hero h1 {
+  color: #FFFFFF;
+  margin-bottom: var(--space-1);
+}
+
+.teacher-hero p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.teacher-hero .btn-light {
+  background: #FFFFFF;
+  color: var(--color-secondary-dark);
+  border-color: #FFFFFF;
+}
+
+.teacher-hero .btn-light:hover {
+  background: #F0FDFA;
+}
+
+.teacher-hero .btn-glass {
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Shortcut Tiles */
+.shortcut-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.shortcut-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.shortcut-tile:hover {
+  border-color: var(--color-secondary-border);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+  color: var(--color-secondary-dark);
+}
+
+.shortcut-tile-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-md);
+  background: var(--color-secondary-light);
+  color: var(--color-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shortcut-tile-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+/* Invite Box */
+.invite-panel {
+  background: linear-gradient(135deg, var(--color-secondary-light) 0%, #FFFFFF 100%);
+  border: 1px solid var(--color-secondary-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+}
+
+.invite-code-pill {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-secondary-dark);
+  background: #FFFFFF;
+  border: 1px dashed var(--color-secondary);
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-4);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.invite-link-group {
+  display: flex;
+  align-items: stretch;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.invite-link-group .form-control {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  background: #FFFFFF;
+}
+
+/* Submission Review Split Layout */
+.review-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(320px, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.review-preview-frame {
+  width: 100%;
+  min-height: 260px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: #FFFFFF;
+}
+
+.grading-panel {
+  position: sticky;
+  top: calc(var(--topbar-height) + var(--space-5));
+}
+
+.score-input-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.score-input-row input {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 800;
+  text-align: center;
+  max-width: 120px;
+}
+
+.score-max-label {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+}
+
+.grade-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.grade-history-item {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  font-size: var(--text-xs);
+}
+
+/* Profile Teacher Banner */
+.profile-banner--teacher {
+  background: linear-gradient(120deg, var(--color-secondary-light) 0%, var(--color-surface) 70%);
+}
+
+/* Tombol Logout Sidebar */
+.sidebar-logout-btn {
+    width: 100%;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    text-align: left;
+    color: #dc5252;
+    margin-top: 8px;
+}
+
+.sidebar-logout-btn:hover {
+    background: #fff0f0;
+    color: #c62828;
+}
