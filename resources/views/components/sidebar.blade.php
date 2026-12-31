@@ -150,10 +150,5 @@
         </div>
       </a>
     @endif
-
-    <button type="button" class="sidebar-link" style="width:100%; background:transparent; border:none;" data-action="logout">
-      <i data-lucide="log-out"></i>
-      <span>Keluar dari Akun</span>
-    </button>
   </div>
 </aside>

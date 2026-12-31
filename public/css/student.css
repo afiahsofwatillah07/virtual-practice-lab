@@ -58,6 +58,12 @@
   border-radius: var(--radius-xl);
   border: 1px solid var(--color-primary-border);
   background: linear-gradient(90deg, var(--color-primary-light) 0%, #FFFFFF 100%);
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.continue-card--info {
+  justify-content: flex-start;
 }
 
 .continue-info {
@@ -66,6 +72,24 @@
   gap: var(--space-4);
   min-width: 0;
   flex: 1;
+}
+
+.continue-text {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: break-word;
+}
+
+.continue-text h3 {
+  line-height: 1.35;
+}
+
+.continue-text p {
+  line-height: 1.55;
+}
+
+.continue-actions {
+  flex-shrink: 0;
 }
 
 .continue-icon {

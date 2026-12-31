@@ -98,32 +98,30 @@ async function renderDashboard() {
     const contEl = document.getElementById('student-continue-card');
     if (contEl) {
       if (nextMat) {
+        contEl.classList.remove('continue-card--info');
         contEl.innerHTML = `
           <div class="continue-info">
-            <div class="continue-icon"><i data-lucide="book-open"></i></div>
-            <div style="min-width:0;">
+            <div class="continue-icon" aria-hidden="true"><i data-lucide="book-open"></i></div>
+            <div class="continue-text">
               <div class="text-small text-primary fw-600">Lanjutkan Belajar • ${escapeHtml(nextMat.subject)}</div>
               <h3 style="margin-top:2px;">${escapeHtml(nextMat.title)}</h3>
               <p class="text-small mt-2">${escapeHtml(nextMat.description)}</p>
             </div>
           </div>
-          <div class="row-wrap">
+          <div class="row-wrap continue-actions">
             <a href="/student/material-detail?id=${encodeURIComponent(nextMat.id)}" class="btn btn-primary"><i data-lucide="play"></i> Baca Materi</a>
             <a href="/student/practice" class="btn btn-outline"><i data-lucide="code-2"></i> Buka Virtual Lab</a>
           </div>
         `;
       } else {
+        contEl.classList.add('continue-card--info');
         contEl.innerHTML = `
           <div class="continue-info">
-            <div class="continue-icon"><i data-lucide="code-2"></i></div>
-            <div>
+            <div class="continue-icon" aria-hidden="true"><i data-lucide="code-2"></i></div>
+            <div class="continue-text">
               <h3>Belum Ada Materi di Kelas Anda</h3>
-              <p class="text-small">Bergabunglah ke kelas menggunakan kode undangan guru atau mulai berlatih HTML mandiri di Virtual Lab.</p>
+              <p class="text-small mt-2">Bergabunglah ke kelas menggunakan kode undangan guru atau mulai berlatih HTML secara mandiri melalui menu navigasi.</p>
             </div>
-          </div>
-          <div class="row-wrap">
-            <a href="/student/class-join" class="btn btn-outline"><i data-lucide="user-plus"></i> Gabung Kelas</a>
-            <a href="/student/practice" class="btn btn-primary"><i data-lucide="play"></i> Buka Virtual Lab</a>
           </div>
         `;
       }
